@@ -1,24 +1,25 @@
+package Inheritances;
 
 class Dog {
     void bark() {
-        System.out.println("Dog Bark!");
+        System.out.println("Inheritances.Dog Bark!");
     }
 }
 
 class Lion extends Dog {
     void roar() {
-        System.out.println("Lion Roar!");
+        System.out.println("Inheritances.Lion Roar!");
     }
 }
 
 class Animal extends Lion{
 
     void sound() {
-        System.out.println("Animal Makes Sound");
+        System.out.println("Inheritances.Animal Makes Sound");
     }
 }
 /**
- * Inheritance
+ * Inheritances.Inheritance
  */
 public class Inheritance {
     public static void main(String[] args) {
