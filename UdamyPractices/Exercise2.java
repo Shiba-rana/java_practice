@@ -83,7 +83,7 @@ public class Exercise2 {
         Machine fan = new Fan("Fan");
         Machine washer = new WashingMachine("Washing Machine");
 
-        System.out.print(fan.start());
+        System.out.println(fan.start());
         System.out.print(washer.start());
     }
 }
