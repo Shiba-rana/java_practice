@@ -1,87 +1,39 @@
+package DSAQuestions;
 import java.util.*;
 
 public class ThreeSum {
 
-    public static List<List<Integer>> threeSum(int[] nums) {
-
-        List<List<Integer>> result = new ArrayList<>();
-
-        // Step 1: Sort the array
+    public static void threeSum(int[] nums, int target, int n) {
         Arrays.sort(nums);
+        for(int i = 0; i < n; i++) {
+            if(i == 0 || nums[i] != nums[i-1]) {
+                int j = i + 1, k = n - 1;
+                int tar = target - nums[i];
+                while(j < k) {
+                    if(nums[j] + nums[k] == tar) {
+                        System.out.println(nums[i] + " " + nums[j] + " "  + nums[k]);
+                        while(j < k && nums[j] == nums[j+1]) j++;
+                        while(j < k && nums[k] == nums[k-1]) k--;
+                        j++;
+                        k--;
 
-        // Step 2: Fix one element
-        for (int i = 0; i < nums.length - 2; i++) {
-
-            // Skip duplicate values
-            if (i > 0 && nums[i] == nums[i - 1]) {
-                continue;
-            }
-
-            // If current number is greater than 0,
-            // three numbers cannot make sum 0
-            if (nums[i] > 0) {
-                break;
-            }
-
-            int left = i + 1;
-            int right = nums.length - 1;
-
-            // Step 3: Two pointer approach
-            while (left < right) {
-
-                int sum = nums[i] + nums[left] + nums[right];
-
-                if (sum == 0) {
-
-                    // Found a valid triplet
-                    result.add(Arrays.asList(
-                            nums[i],
-                            nums[left],
-                            nums[right]
-                    ));
-
-                    // Skip duplicate left values
-                    while (left < right &&
-                           nums[left] == nums[left + 1]) {
-                        left++;
+                    } else if(nums[j] + nums[k] < tar) {
+                        j++;
+                    } else {
+                        k--;
                     }
-
-                    // Skip duplicate right values
-                    while (left < right &&
-                           nums[right] == nums[right - 1]) {
-                        right--;
-                    }
-
-                    // Move both pointers
-                    left++;
-                    right--;
-
-                } else if (sum < 0) {
-
-                    // Need a bigger sum
-                    left++;
-
-                } else {
-
-                    // Need a smaller sum
-                    right--;
                 }
             }
         }
-
-        return result;
     }
+
 
     public static void main(String[] args) {
 
         int[] nums = {-1, 0, 1, 2, -1, -4};
+        int target = 0;
+        int n = nums.length;
+        threeSum(nums, target, n);
 
-        List<List<Integer>> result = threeSum(nums);
-
-        System.out.println("Triplets:");
-
-        for (List<Integer> triplet : result) {
-            System.out.println(triplet);
-        }
     }
 }
