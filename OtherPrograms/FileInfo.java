@@ -1,5 +1,6 @@
+package OtherPrograms;
+
 import java.io.File;
-import java.io.*;
 
 public class FileInfo {
 

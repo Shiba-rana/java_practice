@@ -1,4 +1,4 @@
-// Example 1
+package Interface;// Example 1
 
 //interface Payment {
 //    void pay();

@@ -1,3 +1,5 @@
+package OtherPrograms;
+
 import java.util.*;
 class Car {
     Scanner sc = new Scanner(System.in);

@@ -1,3 +1,5 @@
+package OtherPrograms;
+
 import java.util.Scanner;
 public class Si {
     public static void main(String[] args) {

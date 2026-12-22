@@ -1,3 +1,4 @@
+package DSAQuestions;
 import java.util.Scanner;
 
 class Factorial {

@@ -1,3 +1,5 @@
+package OtherPrograms;
+
 public class Student {
     int y;
     String n;

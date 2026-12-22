@@ -1,3 +1,5 @@
+package OtherPrograms;
+
 class methodOverloading {
     static int add(int a, int b) {
         return a + b;

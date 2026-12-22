@@ -1,3 +1,5 @@
+package OtherPrograms;
+
 public class AnonymousInnerClass {
     public void show() {
         System.out.print("Inner Class");

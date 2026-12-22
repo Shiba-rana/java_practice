@@ -1,3 +1,5 @@
+package OtherPrograms;
+
 import java.util.*;
 
 public class arrInput {
